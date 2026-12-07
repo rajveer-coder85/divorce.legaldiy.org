@@ -74,4 +74,12 @@ class JourneyVettingSubmission extends Model
             default => 'Not recorded',
         };
     }
+
+    public function getWhatsappUrlAttribute(): string
+    {
+        $phone = preg_replace('/\D/', '', $this->phone);
+        $message = 'Hi, I have been assigned to assist you on your application. My name is Raj. Can you please save our number?';
+
+        return 'https://wa.me/'.$phone.'?text='.rawurlencode($message);
+    }
 }

@@ -144,6 +144,8 @@ class JourneyVettingTest extends TestCase
             ->assertSee('Nur Aisyah Ahmad')
             ->assertSee('applicant@example.com')
             ->assertSee('900101-14-5678')
+            ->assertSee('Message on WhatsApp')
+            ->assertSee('https://wa.me/60123456789?text=Hi%2C%20I%20have%20been%20assigned%20to%20assist%20you%20on%20your%20application.%20My%20name%20is%20Raj.%20Can%20you%20please%20save%20our%20number%3F', false)
             ->assertSee('RM 4,000–RM 5,999')
             ->assertDontSee('••••••-••-5678');
     }
