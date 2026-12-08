@@ -35,10 +35,8 @@
                     </dl>
                     <div class="submission-actions">
                         <a class="whatsapp-action" href="{{ $submission->whatsapp_url }}" target="_blank" rel="noopener noreferrer" aria-label="Message {{ $submission->full_name }} on WhatsApp">
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4Zm-8.4 18.2c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.3 4.6Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.7.1-1.7-.9-2.9-1.6-4-3.6-.3-.6.3-.5.9-1.8.1-.2 0-.4 0-.6L8 6.7c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.3 1.4 3.5.2.2 2.4 3.7 5.9 5.2 2.2.9 3 .9 4.1.8.7-.1 1.8-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.3-.5-.4-.8-.6Z"/></svg>
-                            <span>Message on WhatsApp</span>
+                            Send WhatsApp
                         </a>
-                        <small>Opens a chat with your introduction ready to send.</small>
                     </div>
                     @if($submission->support_needs)<div class="submission-support"><span>Support notes</span><p>{{ $submission->support_needs }}</p></div>@endif
                 </div>

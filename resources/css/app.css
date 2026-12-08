@@ -444,7 +444,7 @@ body{overflow-x:hidden;font-size:16px}
 .submission-details dt{color:var(--muted);font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .submission-details dd{margin:.2rem 0 0;color:var(--navy);font-size:.78rem;font-weight:800;overflow-wrap:anywhere}
 .submission-details .submission-detail-wide{grid-column:1/-1}
-.submission-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;margin:.25rem 0 .8rem}.submission-actions small{color:var(--muted);font-size:.7rem}.whatsapp-action{min-height:44px;display:inline-flex;align-items:center;gap:.55rem;padding:.65rem .9rem;border-radius:8px;background:#25d366;color:#073b22;font-size:.75rem;font-weight:900;box-shadow:0 7px 18px rgba(37,211,102,.2)}.whatsapp-action:hover{background:#20bd5a}.whatsapp-action:focus-visible{outline:3px solid rgba(37,211,102,.35);outline-offset:3px}.whatsapp-action svg{width:20px;height:20px;flex:none;fill:currentColor}
+.submission-actions{margin:.25rem 0 .8rem}.whatsapp-action{min-height:40px;display:inline-flex;align-items:center;padding:.55rem .85rem;border-radius:8px;background:#25d366;color:#073b22;font-size:.72rem;font-weight:900;box-shadow:0 7px 18px rgba(37,211,102,.2)}.whatsapp-action:hover{background:#20bd5a}.whatsapp-action:focus-visible{outline:3px solid rgba(37,211,102,.35);outline-offset:3px}
 .confidence-score{color:var(--teal-dark)}
 .submission-topics{padding:.85rem;border-radius:9px;background:var(--cream)}
 .submission-topics>div{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
