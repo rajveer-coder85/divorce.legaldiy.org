@@ -145,7 +145,7 @@ class JourneyVettingTest extends TestCase
             ->assertSee('applicant@example.com')
             ->assertSee('900101-14-5678')
             ->assertSee('Send WhatsApp')
-            ->assertSee('https://wa.me/60123456789?text=Hi%2C%20I%20have%20been%20assigned%20to%20assist%20you%20on%20your%20application.%20My%20name%20is%20Raj.%20Can%20you%20please%20save%20our%20number%3F', false)
+            ->assertSee('https://wa.me/60123456789?text=Hi%20Nur%20Aisyah%20Ahmad%2C%20I%27m%20Raj%20from%20Legal%20DIY%20Org.%20I%27ve%20been%20assigned%20to%20assist%20you%20with%20your%20application%20%28Reference%3A%20LD-260904-ABC123%29.%20Are%20you%20still%20interested%20in%20learning%20more%20about%20how%20we%20can%20assist%20you%3F%20If%20so%2C%20please%20reply%20%22Yes%2C%22%20and%20I%27ll%20guide%20you%20through%20the%20next%20steps.%20Please%20save%20this%20number%20for%20future%20updates.%20Thank%20you.', false)
             ->assertSee('RM 4,000–RM 5,999')
             ->assertDontSee('••••••-••-5678');
     }

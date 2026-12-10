@@ -78,7 +78,7 @@ class JourneyVettingSubmission extends Model
     public function getWhatsappUrlAttribute(): string
     {
         $phone = preg_replace('/\D/', '', $this->phone);
-        $message = 'Hi, I have been assigned to assist you on your application. My name is Raj. Can you please save our number?';
+        $message = "Hi {$this->full_name}, I'm Raj from Legal DIY Org. I've been assigned to assist you with your application (Reference: {$this->reference}). Are you still interested in learning more about how we can assist you? If so, please reply \"Yes,\" and I'll guide you through the next steps. Please save this number for future updates. Thank you.";
 
         return 'https://wa.me/'.$phone.'?text='.rawurlencode($message);
     }
